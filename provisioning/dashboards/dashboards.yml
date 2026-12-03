@@ -1,0 +1,13 @@
+apiVersion: 1
+
+providers:
+  - name: indicadores
+    orgId: 1
+    folder: Indicadores Socioeconómicos
+    type: file
+    disableDeletion: true
+    updateIntervalSeconds: 30
+    allowUiUpdates: true
+    options:
+      path: /var/lib/grafana/dashboards
+      foldersFromFilesStructure: false

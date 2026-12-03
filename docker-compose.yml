@@ -1,16 +1,19 @@
 services:
   grafana:
-    image: grafana/grafana:latest
+    image: grafana/grafana:13.3.2
     container_name: indicadores-grafana
     restart: unless-stopped
+
     ports:
       - "127.0.0.1:3000:3000"
+
     environment:
-      GF_PLUGINS_PREINSTALL: yesoreyeram-infinity-datasource
+      GF_PLUGINS_PREINSTALL_SYNC: yesoreyeram-infinity-datasource
+
     volumes:
       - grafana_data:/var/lib/grafana
-      - ./grafana/dashboards:/etc/grafana/dashboards:ro
-      - ./grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./dashboards:/var/lib/grafana/dashboards:ro
+      - ./provisioning:/etc/grafana/provisioning:ro
 
 volumes:
   grafana_data:
