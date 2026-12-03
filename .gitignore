@@ -5,3 +5,5 @@ docker-compose.backup.yml
 docker-compose.test.yml
 .DS_Store
 .env
+
+# Exclusiones del entorno local
