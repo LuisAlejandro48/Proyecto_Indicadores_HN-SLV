@@ -178,3 +178,4 @@ El dashboard y la fuente de datos se configuran automáticamente durante la inst
 
 No se requiere una base de datos externa.
 
+
