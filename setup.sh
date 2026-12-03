@@ -83,3 +83,5 @@ if [ "$use_sudo" = 1 ]; then
 else
     bash install.sh
 fi
+
+# Instalador para Linux y macOS
