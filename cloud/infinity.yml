@@ -11,3 +11,5 @@ datasources:
       allowedHosts:
         - https://raw.githubusercontent.com
       allowDangerousHTTPMethods: false
+
+# Configuracion de Grafana para alojamiento en la nube
