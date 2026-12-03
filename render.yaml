@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: indicadores-hn-slv
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: GF_SECURITY_ADMIN_PASSWORD
+        generateValue: true
+      - key: GF_SECURITY_SECRET_KEY
+        generateValue: true
