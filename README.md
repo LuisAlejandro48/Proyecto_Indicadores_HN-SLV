@@ -9,6 +9,16 @@ El proyecto contiene 20 visualizaciones organizadas en cuatro secciones:
 - Desarrollo humano y geográfico.
 - Infraestructura y servicios.
 
+## Acceso directo al dashboard
+
+Si no desea o no puede instalar Docker, puede acceder al dashboard directamente desde el navegador:
+
+**[Visualizar dashboard](https://indicadores-hn-slv.onrender.com/)**
+
+No requiere instalación de software, registro ni inicio de sesión.
+
+El servicio está alojado en Render. Debido a las limitaciones del alojamiento gratuito, la primera carga puede tardar aproximadamente un minuto si el servidor se encuentra inactivo.
+
 ## Instalación automática
 
 No es necesario instalar Git, Grafana ni Docker previamente. El instalador descarga el proyecto e instala Docker cuando no está disponible, siempre que el sistema sea compatible.
