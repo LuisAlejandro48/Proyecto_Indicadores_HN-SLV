@@ -18,3 +18,5 @@ services:
 
 volumes:
   grafana_data:
+
+# Configuracion del entorno Docker local
