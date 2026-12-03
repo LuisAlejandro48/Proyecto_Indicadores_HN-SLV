@@ -13,3 +13,5 @@ services:
         generateValue: true
       - key: GF_SECURITY_SECRET_KEY
         generateValue: true
+
+# Despliegue del servicio en Render
