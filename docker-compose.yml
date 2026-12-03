@@ -9,6 +9,7 @@ services:
 
     environment:
       GF_PLUGINS_PREINSTALL_SYNC: yesoreyeram-infinity-datasource
+      GF_DASHBOARDS_DEFAULT_HOME_DASHBOARD_PATH: /var/lib/grafana/dashboards/indicadores.json
 
     volumes:
       - grafana_data:/var/lib/grafana
