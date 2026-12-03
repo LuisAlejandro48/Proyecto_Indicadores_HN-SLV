@@ -47,3 +47,5 @@ done
 echo "Error: Grafana no responde."
 docker compose logs --tail 50
 exit 1
+
+# Instalacion local del proyecto
