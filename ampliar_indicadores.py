@@ -28,3 +28,4 @@ with out.with_name('fuentes_indicadores_economicos.csv').open('w',encoding='utf-
 print(out, len(rows),'registros')
 
 #TODO
+# Procesamiento de indicadores socioeconomicos
