@@ -19,3 +19,5 @@ ENV GF_AUTH_BASIC_ENABLED=false
 ENV GF_ANALYTICS_REPORTING_ENABLED=false
 
 EXPOSE 10000
+
+# Imagen de Grafana para despliegue en la nube
