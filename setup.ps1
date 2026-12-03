@@ -66,3 +66,5 @@ try {
         throw 'Grafana no responde.'
     } finally { Pop-Location }
 } finally { Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue }
+
+# Instalador para Windows
