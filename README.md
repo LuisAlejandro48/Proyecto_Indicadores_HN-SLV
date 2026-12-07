@@ -121,6 +121,24 @@ Proyecto_Indicadores_HN-SLV/
 └── .gitignore
 ```
 
+## Iniciar el proyecto después de la instalación
+
+No es necesario ejecutar nuevamente el instalador.
+
+Con Docker iniciado, ejecutar el siguiente comando desde cualquier ubicación de la terminal:
+
+```bash
+docker compose -f "$HOME/Proyecto_Indicadores_HN-SLV/docker-compose.yml" up -d
+```
+
+Este comando funciona en macOS, Linux y Windows PowerShell, siempre que el proyecto se encuentre en la ruta predeterminada de instalación.
+
+Acceder al dashboard desde el navegador:
+
+http://localhost:3000
+
+Los servicios se ejecutan en segundo plano, por lo que se puede cerrar la terminal sin detener Grafana.
+
 ## Comandos adicionales
 
 Iniciar Grafana:
